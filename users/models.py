@@ -19,5 +19,9 @@ class Perfil(models.Model):
         default=Tipo.USER,
     )
 
+    class Meta:
+        verbose_name = 'Perfil'
+        verbose_name_plural = 'Perfis'
+
     def __str__(self):
         return f'{self.utilizador} ({self.get_tipo_display()})'

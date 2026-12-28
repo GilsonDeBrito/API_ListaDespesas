@@ -16,5 +16,9 @@ class Categoria(models.Model):
         related_name='categorias',
     )
 
+    class Meta:
+        verbose_name = 'Categoria'
+        verbose_name_plural = 'Categorias'
+        
     def __str__(self):
         return self.nome
